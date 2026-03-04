@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Avengers Superhero App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <h1>AVENGERS: EARTH'S MIGHTIEST HEROES</h1>
+    </header>
+
+    <main id="menu">
+        <!-- Original 3 -->
+        <a href="ironman.html" class="hero-card"><img src="images/ironman.jpg"><h3>Iron Man</h3></a>
+        <a href="cap.html" class="hero-card"><img src="images/cap.jpg"><h3>Captain America</h3></a>
+        <a href="thor.html" class="hero-card"><img src="images/thor.jpg"><h3>Thor</h3></a>
+
+        <!-- New 3 added -->
+        <a href="hulk.html" class="hero-card"><img src="images/hulk.jpg"><h3>The Hulk</h3></a>
+        <a href="widow.html" class="hero-card"><img src="images/widow.jpg"><h3>Black Widow</h3></a>
+        <a href="hawkeye.html" class="hero-card"><img src="images/hawkeye.jpg"><h3>Hawkeye</h3></a>
+    </main>
+</body>
+</html>
